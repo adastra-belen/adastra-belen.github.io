@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>NASA TechRise Challenge | Ad Astra</title>
+<link rel="icon" type="image/png" href="../assets/images/graphic%20design/adastra_logo.png">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<header>
+<a class="logo" href="../index.html"><img src="../assets/images/graphic%20design/adastra_logo.png" alt=""><span>Ad Astra</span></a>
+<nav><a href="../index.html">Home</a><a href="projects.html" aria-current="page">Projects</a><a href="../news.html">News</a><a href="../about.html">About</a><a href="../support.html">Support us</a></nav>
+</header>
+<main>
+<p class="eyebrow"><a href="projects.html">Projects</a> / NASA TechRise</p>
+<h1>NASA TechRise Challenge</h1>
+<p>After learning about NASA TechRise in August 2026, a group of juniors made the opportunity a focus for the year. The project is part of our effort to take on ambitious aerospace engineering challenges.</p>
+<figure class="project-feature"><img src="../assets/images/techrise/techrise_soldering.webp" alt="Electronics work at the club's workbench"><figcaption>Hands-on electronics work</figcaption></figure>
+<p>We’ll share more about the team’s progress as the project develops.</p>
+</main>
+<footer class="site-footer"><a class="footer-brand" href="../index.html"><img src="../assets/images/graphic%20design/adastra_logo.png" alt=""><span>Ad Astra</span></a><p>&copy; 2027 Ad Astra, Belen Jesuit</p></footer>
+</body>
+</html>
